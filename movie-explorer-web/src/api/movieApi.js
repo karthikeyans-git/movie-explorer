@@ -1,5 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || ''
-
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '')
 export const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p'
 
 export function getToken() {
