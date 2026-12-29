@@ -96,6 +96,7 @@ public class SecurityConfig {
                 "http://localhost:5173",
                 "http://127.0.0.1:5173",
                 "http://localhost:3000",
+                "https://movie-explorer-eta-ten.vercel.app",
                 "https://movie-explorer-79v8i9guy-karthikeyans-projects-012a716a.vercel.app",
                 "https://movie-explorer-1sysgxkdt-karthikeyans-projects-012a716a.vercel.app"
         ));
